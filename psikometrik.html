@@ -1,0 +1,112 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychometric Assessment | VenturePair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+<aside class="sidebar">
+    <div class="brand"><div class="brand-icon">V</div><h2>VenturePair</h2></div>
+    <div class="sidebar-menu">
+        <p class="menu-label">MENU UTAMA</p>
+        <a href="index.html" class="menu-item">⌂ Beranda</a>
+        <a href="pilih-peran.html" class="menu-item">♙ Pilih Peran</a>
+        <a href="onboarding.html" class="menu-item">▤ Profil Saya</a>
+        <a href="psikometrik.html" class="menu-item active">◉ Tes Psikometrik</a>
+        <a href="matchmaking.html" class="menu-item">✦ AI Matchmaking</a>
+        <a href="trial-sprint.html" class="menu-item">◷ Trial Sprint</a>
+        <a href="venture-readiness.html" class="menu-item">▥ Venture Readiness</a>
+        <p class="menu-label">AKTIVITAS</p>
+        <a href="deliverables.html" class="menu-item">▧ Deliverables</a>
+        <a href="pitch-deck.html" class="menu-item">▣ Pitch Deck</a>
+        <a href="track-record.html" class="menu-item">◴ Riwayat Kolaborasi</a>
+        <p class="menu-label">ADMINISTRASI</p>
+        <a href="dashboard-admin.html" class="menu-item">▦ Dashboard Admin</a>
+        <a href="ai-venture-analyst.html" class="menu-item">✧ AI Venture Analyst</a>
+    </div>
+</aside>
+
+<main class="main-content">
+<header class="topbar">
+    <div class="topbar-title">
+        <h3>Psychometric Assessment</h3>
+        <p>Understand your personality and working style</p>
+    </div>
+    <div class="topbar-avatar">S</div>
+</header>
+
+<section class="dashboard-content">
+    <div class="welcome-card">
+        <div class="welcome-text">
+            <span class="welcome-label">PERSONALITY ASSESSMENT</span>
+            <h1>Discover Your Strengths</h1>
+            <p>Kenali karakter, cara berpikir, dan gaya kolaborasimu untuk menemukan co-founder yang tepat.</p>
+        </div>
+    </div>
+
+    <div class="content-card">
+        <div class="section-heading">
+            <div>
+                <h2>Collaboration Profile</h2>
+                <p>Jawab pertanyaan berikut sesuai dengan dirimu.</p>
+            </div>
+            <span class="match-score">Assessment</span>
+        </div>
+
+        <form id="psychometricForm">
+            <div class="question-block">
+                <h3>01. Bagaimana kamu menghadapi sebuah tantangan?</h3>
+                <label><input type="radio" name="q1" value="Analytical" required> Menganalisis masalah sebelum mengambil keputusan.</label>
+                <label><input type="radio" name="q1" value="Creative"> Mencari ide dan solusi yang inovatif.</label>
+                <label><input type="radio" name="q1" value="Action-oriented"> Langsung mengambil tindakan dan mencoba solusi.</label>
+            </div>
+
+            <div class="question-block">
+                <h3>02. Apa peran yang paling nyaman kamu lakukan dalam tim?</h3>
+                <label><input type="radio" name="q2" value="Leader" required> Mengarahkan tim dan mengambil keputusan.</label>
+                <label><input type="radio" name="q2" value="Strategist"> Menyusun strategi dan menganalisis peluang.</label>
+                <label><input type="radio" name="q2" value="Executor"> Menyelesaikan tugas dan memastikan target tercapai.</label>
+            </div>
+
+            <div class="question-block">
+                <h3>03. Bagaimana gaya komunikasimu?</h3>
+                <label><input type="radio" name="q3" value="Open" required> Terbuka dan aktif menyampaikan pendapat.</label>
+                <label><input type="radio" name="q3" value="Thoughtful"> Lebih suka mendengarkan sebelum berbicara.</label>
+                <label><input type="radio" name="q3" value="Collaborative"> Mengutamakan diskusi dan kesepakatan bersama.</label>
+            </div>
+
+            <div class="question-block">
+                <h3>04. Apa yang paling memotivasimu dalam membangun startup?</h3>
+                <label><input type="radio" name="q4" value="Innovation" required> Menciptakan sesuatu yang baru.</label>
+                <label><input type="radio" name="q4" value="Impact"> Memberikan dampak positif bagi orang lain.</label>
+                <label><input type="radio" name="q4" value="Growth"> Mengembangkan kemampuan dan pengalaman.</label>
+            </div>
+
+            <button type="submit" class="primary-button">Selesaikan Assessment</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 VenturePair</p>
+    <p>Build Your Future Together.</p>
+</footer>
+</main>
+</div>
+
+<script>
+document.getElementById("psychometricForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(this).entries());
+    localStorage.setItem("venturepairPsychometric", JSON.stringify(data));
+    alert("Assessment berhasil disimpan!");
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+```

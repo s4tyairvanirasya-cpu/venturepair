@@ -1,0 +1,39 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Admin | VenturePair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+<main class="main-content" style="margin:0;width:100%">
+<section class="dashboard-content">
+<div class="content-card" style="max-width:480px;margin:50px auto">
+<div class="brand"><div class="brand-icon">V</div><h2>VenturePair Admin</h2></div>
+<h2>Login Administrator</h2>
+<p>Masuk untuk mengelola platform.</p>
+<form id="adminLoginForm">
+<label>Email admin</label>
+<input type="email" name="email" placeholder="admin@email.com" required>
+<label>Password</label>
+<input type="password" name="password" placeholder="Masukkan password" required>
+<button class="primary-button" type="submit">Login</button>
+</form>
+<p style="margin-top:20px">Belum memiliki akun? <a href="admin-register.html">Registrasi admin</a></p>
+<a href="index.html" class="secondary-button">Kembali ke Beranda</a>
+</div>
+</section>
+</main>
+</div>
+<script>
+document.getElementById("adminLoginForm").addEventListener("submit", function(e) {
+e.preventDefault();
+alert("Ini hanya prototype. Login admin belum terhubung ke sistem autentikasi.");
+});
+</script>
+</body>
+</html>
+```

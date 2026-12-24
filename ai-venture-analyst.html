@@ -1,0 +1,62 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Venture Analyst | VenturePair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+<aside class="sidebar">
+<div class="brand"><div class="brand-icon">V</div><h2>VenturePair</h2></div>
+<div class="sidebar-menu">
+<a href="index.html" class="menu-item">⌂ Beranda</a>
+<a href="pilih-peran.html" class="menu-item">♙ Pilih Peran</a>
+<a href="onboarding.html" class="menu-item">▤ Profil Saya</a>
+<a href="psikometrik.html" class="menu-item">◉ Tes Psikometrik</a>
+<a href="matchmaking.html" class="menu-item">✦ AI Matchmaking</a>
+<a href="trial-sprint.html" class="menu-item">◷ Trial Sprint</a>
+<a href="venture-readiness.html" class="menu-item">▥ Venture Readiness</a>
+<a href="deliverables.html" class="menu-item">▧ Deliverables</a>
+<a href="pitch-deck.html" class="menu-item">▣ Pitch Deck</a>
+<a href="track-record.html" class="menu-item">◴ Riwayat Kolaborasi</a>
+<a href="dashboard-admin.html" class="menu-item">▦ Dashboard Admin</a>
+<a href="ai-venture-analyst.html" class="menu-item active">✧ AI Venture Analyst</a>
+</div>
+</aside>
+<main class="main-content">
+<header class="topbar"><div class="topbar-title"><h3>AI Venture Analyst</h3><p>Analisis ide dan peluang bisnis</p></div><div class="topbar-avatar">S</div></header>
+<section class="dashboard-content">
+<div class="welcome-card">
+<div class="welcome-text"><span class="welcome-label">VENTURE INSIGHTS</span><h1>Analisis Ide Bisnismu</h1><p>Masukkan gambaran ide bisnis untuk mendapatkan contoh analisis awal.</p></div>
+</div>
+<div class="content-card">
+<h2>Analisis Ide Startup</h2>
+<form id="analystForm">
+<label>Nama ide bisnis</label>
+<input type="text" name="idea" placeholder="Contoh: Aplikasi edukasi" required>
+<label>Deskripsi ide bisnis</label>
+<textarea name="description" rows="5" placeholder="Jelaskan masalah, solusi, dan calon pengguna..." required></textarea>
+<button type="submit" class="primary-button">Analisis Ide</button>
+</form>
+<div id="analysisResult" style="margin-top:20px"></div>
+</div>
+</section>
+<footer class="footer"><p>© 2026 VenturePair</p><p>Build Your Future Together.</p></footer>
+</main>
+</div>
+<script>
+document.getElementById("analystForm").addEventListener("submit", function(e) {
+e.preventDefault();
+const data = new FormData(this);
+localStorage.setItem("ventureAnalystIdea", JSON.stringify(Object.fromEntries(data)));
+document.getElementById("analysisResult").innerHTML =
+"<h3>Ide berhasil disimpan</h3><p>Prototype ini belum terhubung ke AI. Lakukan riset pasar, validasi masalah, dan uji solusi bersama calon pengguna.</p>";
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+```

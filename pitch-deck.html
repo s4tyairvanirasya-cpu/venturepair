@@ -1,0 +1,130 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pitch Deck | VenturePair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+<aside class="sidebar">
+    <div class="brand"><div class="brand-icon">V</div><h2>VenturePair</h2></div>
+    <div class="sidebar-menu">
+        <p class="menu-label">MENU UTAMA</p>
+        <a href="index.html" class="menu-item">⌂ Beranda</a>
+        <a href="pilih-peran.html" class="menu-item">♙ Pilih Peran</a>
+        <a href="onboarding.html" class="menu-item">▤ Profil Saya</a>
+        <a href="psikometrik.html" class="menu-item">◉ Tes Psikometrik</a>
+        <a href="matchmaking.html" class="menu-item">✦ AI Matchmaking</a>
+        <a href="trial-sprint.html" class="menu-item">◷ Trial Sprint</a>
+        <a href="venture-readiness.html" class="menu-item">▥ Venture Readiness</a>
+        <p class="menu-label">AKTIVITAS</p>
+        <a href="deliverables.html" class="menu-item">▧ Deliverables</a>
+        <a href="pitch-deck.html" class="menu-item active">▣ Pitch Deck</a>
+        <a href="track-record.html" class="menu-item">◴ Riwayat Kolaborasi</a>
+        <p class="menu-label">ADMINISTRASI</p>
+        <a href="dashboard-admin.html" class="menu-item">▦ Dashboard Admin</a>
+        <a href="ai-venture-analyst.html" class="menu-item">✧ AI Venture Analyst</a>
+    </div>
+</aside>
+
+<main class="main-content">
+<header class="topbar">
+    <div class="topbar-title">
+        <h3>Pitch Deck Workspace</h3>
+        <p>Build, organize, and present your venture idea</p>
+    </div>
+    <div class="topbar-avatar">S</div>
+</header>
+
+<section class="dashboard-content">
+    <div class="welcome-card">
+        <div class="welcome-text">
+            <span class="welcome-label">STARTUP DEVELOPMENT</span>
+            <h1>Bring Your Idea to Life.</h1>
+            <p>Susun ide bisnis menjadi presentasi yang terstruktur, menarik, dan siap dipresentasikan.</p>
+        </div>
+    </div>
+
+    <div class="section-heading">
+        <div>
+            <h2>Venture Information</h2>
+            <p>Lengkapi informasi dasar startup yang sedang kamu kembangkan.</p>
+        </div>
+    </div>
+
+    <div class="content-card">
+        <form id="pitchForm">
+            <label>Nama Startup</label>
+            <input type="text" name="startup" placeholder="Masukkan nama venture" required>
+
+            <label>Tagline</label>
+            <input type="text" name="tagline" placeholder="Deskripsikan startup dalam satu kalimat">
+
+            <label>Problem Statement</label>
+            <textarea name="problem" rows="4" placeholder="Masalah utama apa yang ingin diselesaikan?" required></textarea>
+
+            <label>Proposed Solution</label>
+            <textarea name="solution" rows="4" placeholder="Bagaimana produk atau layananmu menyelesaikan masalah tersebut?" required></textarea>
+
+            <label>Target Market</label>
+            <input type="text" name="market" placeholder="Siapa target pengguna atau pelangganmu?" required>
+
+            <label>Business Model</label>
+            <textarea name="business" rows="3" placeholder="Bagaimana startup menghasilkan pendapatan?"></textarea>
+
+            <label>Competitive Advantage</label>
+            <textarea name="advantage" rows="3" placeholder="Apa keunggulan yang membedakan startup-mu?"></textarea>
+
+            <button type="submit" class="primary-button">Simpan Venture Information</button>
+        </form>
+    </div>
+
+    <div class="content-card" style="margin-top:24px">
+        <h2>Pitch Deck Structure</h2>
+        <p>Gunakan susunan berikut sebagai panduan presentasi startup.</p>
+
+        <div class="activity-item">
+            <div class="activity-dot green-dot"></div>
+            <div><h4>01. Introduction</h4><p>Perkenalan dan gambaran umum startup.</p></div>
+        </div>
+        <div class="activity-item">
+            <div class="activity-dot blue-dot"></div>
+            <div><h4>02. Problem & Solution</h4><p>Masalah yang ditemukan dan solusi yang ditawarkan.</p></div>
+        </div>
+        <div class="activity-item">
+            <div class="activity-dot orange-dot"></div>
+            <div><h4>03. Market Opportunity</h4><p>Target pasar dan peluang pengembangan bisnis.</p></div>
+        </div>
+        <div class="activity-item">
+            <div class="activity-dot green-dot"></div>
+            <div><h4>04. Business Model</h4><p>Strategi bisnis dan sumber pendapatan.</p></div>
+        </div>
+        <div class="activity-item">
+            <div class="activity-dot blue-dot"></div>
+            <div><h4>05. Team & Closing</h4><p>Perkenalan tim dan kesimpulan presentasi.</p></div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 VenturePair</p>
+    <p>Build Your Future Together.</p>
+</footer>
+</main>
+</div>
+
+<script>
+document.getElementById("pitchForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(this).entries());
+    localStorage.setItem("venturePitch", JSON.stringify(data));
+    alert("Informasi venture berhasil disimpan!");
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+```

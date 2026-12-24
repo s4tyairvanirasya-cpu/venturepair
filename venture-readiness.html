@@ -1,0 +1,59 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venture Readiness | VenturePair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+<aside class="sidebar">
+<div class="brand"><div class="brand-icon">V</div><h2>VenturePair</h2></div>
+<div class="sidebar-menu">
+<a href="index.html" class="menu-item">⌂ Beranda</a>
+<a href="pilih-peran.html" class="menu-item">♙ Pilih Peran</a>
+<a href="onboarding.html" class="menu-item">▤ Profil Saya</a>
+<a href="psikometrik.html" class="menu-item">◉ Tes Psikometrik</a>
+<a href="matchmaking.html" class="menu-item">✦ AI Matchmaking</a>
+<a href="trial-sprint.html" class="menu-item">◷ Trial Sprint</a>
+<a href="venture-readiness.html" class="menu-item active">▥ Venture Readiness</a>
+<a href="deliverables.html" class="menu-item">▧ Deliverables</a>
+<a href="pitch-deck.html" class="menu-item">▣ Pitch Deck</a>
+<a href="track-record.html" class="menu-item">◴ Riwayat Kolaborasi</a>
+<a href="dashboard-admin.html" class="menu-item">▦ Dashboard Admin</a>
+<a href="ai-venture-analyst.html" class="menu-item">✧ AI Venture Analyst</a>
+</div>
+</aside>
+<main class="main-content">
+<header class="topbar"><div class="topbar-title"><h3>Venture Readiness</h3><p>Evaluasi kesiapan usaha</p></div><div class="topbar-avatar">S</div></header>
+<section class="dashboard-content">
+<div class="content-card">
+<h2>Penilaian Kesiapan Venture</h2>
+<p>Isi penilaian sederhana untuk melihat kesiapan ide bisnismu.</p>
+<form id="readinessForm">
+<label>Apakah masalah yang ingin diselesaikan sudah jelas?</label>
+<select name="problem" required><option value="">Pilih jawaban</option><option>Sudah jelas</option><option>Masih perlu riset</option></select>
+<label>Apakah target pengguna sudah ditentukan?</label>
+<select name="target" required><option value="">Pilih jawaban</option><option>Sudah</option><option>Belum</option></select>
+<label>Apakah tim sudah memiliki pembagian tugas?</label>
+<select name="team" required><option value="">Pilih jawaban</option><option>Sudah</option><option>Belum</option></select>
+<button class="primary-button" type="submit">Simpan Penilaian</button>
+</form>
+</div>
+</section>
+<footer class="footer"><p>© 2026 VenturePair</p><p>Build Your Future Together.</p></footer>
+</main>
+</div>
+<script>
+document.getElementById("readinessForm").addEventListener("submit", function(e) {
+e.preventDefault();
+localStorage.setItem("ventureReadiness", JSON.stringify(Object.fromEntries(new FormData(this))));
+alert("Penilaian berhasil disimpan.");
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+```

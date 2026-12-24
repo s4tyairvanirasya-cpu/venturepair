@@ -1,0 +1,45 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registrasi Admin | VenturePair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="main-content" style="margin:0;width:100%">
+<section class="dashboard-content">
+<div class="content-card" style="max-width:480px;margin:40px auto">
+<div class="brand"><div class="brand-icon">V</div><h2>VenturePair Admin</h2></div>
+<h2>Registrasi Administrator</h2>
+<p>Buat data akun admin prototype.</p>
+<form id="registerForm">
+<label>Nama lengkap</label>
+<input type="text" name="name" required>
+<label>Email</label>
+<input type="email" name="email" required>
+<label>Password</label>
+<input type="password" name="password" required>
+<label>Konfirmasi password</label>
+<input type="password" name="confirm" required>
+<button class="primary-button" type="submit">Daftar</button>
+</form>
+<a href="admin-login.html" class="secondary-button">Kembali ke Login</a>
+</div>
+</section>
+</main>
+<script>
+document.getElementById("registerForm").addEventListener("submit", function(e) {
+e.preventDefault();
+const data = new FormData(this);
+if (data.get("password") !== data.get("confirm")) {
+alert("Password dan konfirmasi password tidak sama.");
+return;
+}
+alert("Form registrasi prototype berhasil diisi. Belum membuat akun admin sungguhan.");
+});
+</script>
+</body>
+</html>
+```

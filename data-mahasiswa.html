@@ -1,0 +1,54 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Mahasiswa | VenturePair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+<aside class="sidebar">
+<div class="brand"><div class="brand-icon">V</div><h2>VenturePair</h2></div>
+<div class="sidebar-menu">
+<a href="index.html" class="menu-item">⌂ Beranda</a>
+<a href="pilih-peran.html" class="menu-item">♙ Pilih Peran</a>
+<a href="onboarding.html" class="menu-item">▤ Profil Saya</a>
+<a href="psikometrik.html" class="menu-item">◉ Tes Psikometrik</a>
+<a href="matchmaking.html" class="menu-item">✦ AI Matchmaking</a>
+<a href="trial-sprint.html" class="menu-item">◷ Trial Sprint</a>
+<a href="venture-readiness.html" class="menu-item">▥ Venture Readiness</a>
+<a href="deliverables.html" class="menu-item">▧ Deliverables</a>
+<a href="pitch-deck.html" class="menu-item">▣ Pitch Deck</a>
+<a href="track-record.html" class="menu-item">◴ Riwayat Kolaborasi</a>
+<a href="dashboard-admin.html" class="menu-item active">▦ Dashboard Admin</a>
+<a href="ai-venture-analyst.html" class="menu-item">✧ AI Venture Analyst</a>
+</div>
+</aside>
+<main class="main-content">
+<header class="topbar"><div class="topbar-title"><h3>Data Mahasiswa & Tim</h3><p>Daftar pengguna platform</p></div><div class="topbar-avatar">A</div></header>
+<section class="dashboard-content">
+<div class="content-card">
+<h2>Data Mahasiswa</h2>
+<input type="search" id="studentSearch" placeholder="Cari mahasiswa..." oninput="filterStudents()">
+<div class="activity-item student-row"><div class="partner-avatar avatar-one">A</div><div><h4>Alexandra Putri</h4><p>UI/UX Designer</p></div><span>Aktif</span></div>
+<div class="activity-item student-row"><div class="partner-avatar avatar-two">R</div><div><h4>Rizky Pratama</h4><p>Software Developer</p></div><span>Aktif</span></div>
+<div class="activity-item student-row"><div class="partner-avatar avatar-three">N</div><div><h4>Nadia Aulia</h4><p>Business Strategist</p></div><span>Aktif</span></div>
+</div>
+</section>
+<footer class="footer"><p>© 2026 VenturePair</p><p>Administrator Panel</p></footer>
+</main>
+</div>
+<script>
+function filterStudents() {
+const keyword = document.getElementById("studentSearch").value.toLowerCase();
+document.querySelectorAll(".student-row").forEach(row => {
+row.style.display = row.textContent.toLowerCase().includes(keyword) ? "flex" : "none";
+});
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+```
